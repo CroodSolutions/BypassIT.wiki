@@ -1,0 +1,1 @@
+As a starting point, this project is providing some initial tools and resources for better detection and response, which we hope will one day become the most prominent aspect of the project.  As we all test and evolve these techniques, please help contribute to the body of knowledge related to how to detect and stop such attacks (see initial yara rules to get you started).  
