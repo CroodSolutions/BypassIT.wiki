@@ -1,0 +1,3 @@
+At the moment, the basic scripts that we have in this location are AutoIT reverse shells, although there is a lot of potential here for more complex and covert communication methods.  While such more advanced C2 methods are not something we focused at with phase one, it is definitely something that should be possible as a part of this framework (possibilities range from steganography to protocol tunneling, and beyond).  
+
+While there is a lot of potential for practically unlimited skullduggery here, I suspect the obfuscated reverse shell au3 will actually be more effective than any of us would like it to be (awaiting feedback as it is tested more broadly).  
