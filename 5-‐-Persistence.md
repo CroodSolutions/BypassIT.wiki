@@ -1,0 +1,3 @@
+This section is for basic scripts to establish persistence hooks using, AutoIT, AHK, or similar tools.  Some scripts have been pre-populated to add a new user or initiate a script via registry run key.  There is a lot of potential for this area and multiple new capabilities are currently being developed.  
+
+One area of opportunity that has not been developed yet as of this moment, is a script to add a malicious browser extension.  For example, a script that could establish Chrome Remote Desktop could be pretty interesting.  
