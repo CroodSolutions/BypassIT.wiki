@@ -1,0 +1,3 @@
+The Impact phase offers a lot of frightening potential for AutoIT/AHK that should require a lot of careful attention for all of us in the industry.  For example, we have done multiple tests of using AutoIT to deliver a file encryptor payload launched via PowerShell, and it proved both evasive and effective.  
+
+One concern I have personally, is that someone will combine a zero click RCE, with some of the delivery methods we have discussed here that could be evasive, in a way that is wormable and self-propagating, with the intent of widespread disruption.  It is for this reason that we really need to up our game, as it relates to AutoIT, AHK, and other remote management/admin tools.  
