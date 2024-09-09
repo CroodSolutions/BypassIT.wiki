@@ -69,6 +69,6 @@ Common Imphashes for compiled AutoIT scripts can be found at:
 3. Use Imphash values to identify known compiled AutoIT scripts
 4. Combine multiple detection methods for a more robust defense against AutoIT-based threats
 
-## See Also (other resources)
+## See Also (other helpful resources)
 
-https://github.com/nazywam/AutoIt-Ripper/tree/master
+https://github.com/nazywam/AutoIt-Ripper
