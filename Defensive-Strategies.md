@@ -68,3 +68,7 @@ Common Imphashes for compiled AutoIT scripts can be found at:
 2. Implement YARA rules for file content scanning, especially for suspicious file types
 3. Use Imphash values to identify known compiled AutoIT scripts
 4. Combine multiple detection methods for a more robust defense against AutoIT-based threats
+
+## See Also (other resources)
+
+https://github.com/nazywam/AutoIt-Ripper/tree/master
